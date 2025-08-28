@@ -494,6 +494,233 @@ body {
     color: #059669;
 }
 
+/* Downloads Section */
+.downloads-section {
+    padding: 5rem 0;
+    background: #f1f5f9;
+}
+
+.download-categories {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.download-category {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e1e5e9;
+}
+
+.category-title {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    color: #1f2937;
+}
+
+.category-title i {
+    color: #2563eb;
+}
+
+.downloads-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 1.5rem;
+}
+
+.download-card {
+    background: #f8fafc;
+    border: 2px solid #e1e5e9;
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.download-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border-color: #2563eb;
+}
+
+.download-card.premium {
+    background: linear-gradient(135deg, #fef3c7, #fbbf24);
+    border-color: #f59e0b;
+}
+
+.download-card.premium:hover {
+    border-color: #d97706;
+}
+
+.download-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.download-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 50px;
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    border-radius: 10px;
+    color: white;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.download-card.premium .download-icon {
+    background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+.download-info h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 0.25rem;
+}
+
+.download-source {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.download-description {
+    color: #4b5563;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.download-details {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.download-size,
+.download-license {
+    padding: 4px 12px;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.download-license {
+    background: #ecfdf5;
+    color: #065f46;
+}
+
+.download-btn {
+    width: 100%;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.library-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+.library-card {
+    display: flex;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: #f8fafc;
+    border: 2px solid #e1e5e9;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.library-card:hover {
+    border-color: #2563eb;
+    transform: translateY(-2px);
+}
+
+.library-card i {
+    color: #2563eb;
+    font-size: 1.5rem;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+
+.library-card h4 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #1f2937;
+}
+
+.library-card p {
+    color: #4b5563;
+    margin-bottom: 0.75rem;
+    line-height: 1.6;
+}
+
+.library-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.library-card li {
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+    position: relative;
+    padding-left: 1rem;
+}
+
+.library-card li::before {
+    content: '•';
+    color: #2563eb;
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.legal-disclaimer {
+    margin-top: 3rem;
+    padding: 2rem;
+    background: #fef2f2;
+    border: 2px solid #fecaca;
+    border-radius: 12px;
+}
+
+.disclaimer-content {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+}
+
+.disclaimer-content i {
+    color: #dc2626;
+    font-size: 1.5rem;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+}
+
+.disclaimer-content h4 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: #991b1b;
+}
+
+.disclaimer-content p {
+    color: #7f1d1d;
+    line-height: 1.6;
+}
+
 /* Contact Section */
 .contact-section {
     padding: 5rem 0;
@@ -738,6 +965,19 @@ body {
     }
 
     .filter-container {
+        gap: 0.5rem;
+    }
+
+    .downloads-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .library-info {
+        grid-template-columns: 1fr;
+    }
+
+    .download-details {
+        flex-direction: column;
         gap: 0.5rem;
     }
 }
