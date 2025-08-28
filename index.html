@@ -81,7 +81,7 @@
                 
                 <div class="books-grid" id="booksGrid">
                     <!-- Clinical Pharmacy Books -->
-                    <div class="book-card" data-category="clinical pharmacology">
+                    <div class="book-card" data-category="clinical pharmacology" data-book-id="goodman-gilman">
                         <div class="book-image">
                             <i class="fas fa-book-medical"></i>
                         </div>
@@ -94,13 +94,13 @@
                                 <span class="tag">Clinical</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="goodman-gilman">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="book-card" data-category="clinical">
+                    <div class="book-card" data-category="clinical" data-book-id="clinical-pharmacy">
                         <div class="book-image">
                             <i class="fas fa-stethoscope"></i>
                         </div>
@@ -113,13 +113,13 @@
                                 <span class="tag">Therapeutics</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="clinical-pharmacy">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="book-card" data-category="pharmacology">
+                    <div class="book-card" data-category="pharmacology" data-book-id="rang-dale">
                         <div class="book-image">
                             <i class="fas fa-microscope"></i>
                         </div>
@@ -132,13 +132,13 @@
                                 <span class="tag">Fundamentals</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="rang-dale">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="book-card" data-category="clinical">
+                    <div class="book-card" data-category="clinical" data-book-id="clinical-handbook">
                         <div class="book-image">
                             <i class="fas fa-pills"></i>
                         </div>
@@ -151,13 +151,13 @@
                                 <span class="tag">Handbook</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="clinical-handbook">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="book-card" data-category="research">
+                    <div class="book-card" data-category="research" data-book-id="research-methods">
                         <div class="book-image">
                             <i class="fas fa-flask"></i>
                         </div>
@@ -170,13 +170,13 @@
                                 <span class="tag">Methods</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="research-methods">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
                     </div>
 
-                    <div class="book-card" data-category="pharmacology">
+                    <div class="book-card" data-category="pharmacology" data-book-id="molecular-pharmacology">
                         <div class="book-image">
                             <i class="fas fa-dna"></i>
                         </div>
@@ -189,7 +189,7 @@
                                 <span class="tag">Molecular</span>
                             </div>
                             <div class="book-actions">
-                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <button class="btn-small btn-primary view-details-btn" data-book="molecular-pharmacology">View Details</button>
                                 <a href="#" class="btn-small btn-outline">Add to List</a>
                             </div>
                         </div>
@@ -647,6 +647,70 @@
             </div>
         </div>
     </footer>
+
+    <!-- Book Details Modal -->
+    <div id="bookModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close">&times;</span>
+                <h2 id="modalBookTitle">Book Title</h2>
+            </div>
+            <div class="modal-body">
+                <div class="book-details-container">
+                    <div class="book-info">
+                        <div class="book-cover">
+                            <i id="modalBookIcon" class="fas fa-book"></i>
+                        </div>
+                        <div class="book-meta">
+                            <h3 id="modalBookAuthor">Author</h3>
+                            <p id="modalBookEdition">Edition Info</p>
+                            <p id="modalBookPublisher">Publisher</p>
+                            <p id="modalBookYear">Publication Year</p>
+                            <div class="book-stats">
+                                <span class="stat"><i class="fas fa-file-alt"></i> <span id="modalBookPages">Pages</span></span>
+                                <span class="stat"><i class="fas fa-language"></i> <span id="modalBookLanguage">Language</span></span>
+                                <span class="stat"><i class="fas fa-star"></i> <span id="modalBookRating">Rating</span></span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="book-description-full">
+                        <h4>About This Book</h4>
+                        <p id="modalBookDescription">Full description</p>
+                    </div>
+                    
+                    <div class="book-contents">
+                        <h4>Table of Contents</h4>
+                        <div id="modalBookContents">
+                            <!-- Contents will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="book-preview">
+                        <h4>Preview Chapter</h4>
+                        <div id="modalBookPreview">
+                            <!-- Preview content will be populated by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <div class="book-downloads">
+                        <h4>Available Downloads</h4>
+                        <div class="download-options">
+                            <button class="download-btn-modal" id="downloadPDF">
+                                <i class="fas fa-file-pdf"></i> Download PDF
+                            </button>
+                            <button class="download-btn-modal" id="downloadEPUB">
+                                <i class="fas fa-book-open"></i> Download EPUB
+                            </button>
+                            <button class="download-btn-modal" id="readOnline">
+                                <i class="fas fa-eye"></i> Read Online
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
