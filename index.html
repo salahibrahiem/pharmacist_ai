@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmResource Hub - Essential Resources for Pharmacists</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <i class="fas fa-pills"></i>
+                    <span>PharmResource Hub</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#books" class="nav-link">Books</a></li>
+                    <li class="nav-item"><a href="#websites" class="nav-link">Websites</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Your Gateway to Pharmaceutical Excellence</h1>
+                    <p class="hero-subtitle">Discover essential books, trusted websites, and valuable resources to advance your pharmacy practice and knowledge.</p>
+                    <div class="hero-buttons">
+                        <a href="#books" class="btn btn-primary">Explore Books</a>
+                        <a href="#websites" class="btn btn-secondary">Browse Websites</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-graphic">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <div class="container">
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search books, websites, or topics..." class="search-input">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i>
+                    </button>
+                </div>
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="books">Books</button>
+                    <button class="filter-btn" data-filter="websites">Websites</button>
+                    <button class="filter-btn" data-filter="clinical">Clinical</button>
+                    <button class="filter-btn" data-filter="pharmacology">Pharmacology</button>
+                    <button class="filter-btn" data-filter="research">Research</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Books Section -->
+        <section id="books" class="books-section">
+            <div class="container">
+                <h2 class="section-title">Essential Pharmaceutical Books</h2>
+                <p class="section-subtitle">Comprehensive collection of textbooks and references for pharmacists</p>
+                
+                <div class="books-grid" id="booksGrid">
+                    <!-- Clinical Pharmacy Books -->
+                    <div class="book-card" data-category="clinical pharmacology">
+                        <div class="book-image">
+                            <i class="fas fa-book-medical"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Goodman & Gilman's The Pharmacological Basis of Therapeutics</h3>
+                            <p class="book-author">By Laurence Brunton, Björn Knollmann, Randa Hilal-Dandan</p>
+                            <p class="book-description">The definitive reference on pharmacology and toxicology for healthcare professionals.</p>
+                            <div class="book-tags">
+                                <span class="tag">Pharmacology</span>
+                                <span class="tag">Clinical</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="clinical">
+                        <div class="book-image">
+                            <i class="fas fa-stethoscope"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Clinical Pharmacy and Therapeutics</h3>
+                            <p class="book-author">By Roger Walker, Cate Whittlesea</p>
+                            <p class="book-description">Comprehensive guide to clinical pharmacy practice and patient care.</p>
+                            <div class="book-tags">
+                                <span class="tag">Clinical</span>
+                                <span class="tag">Therapeutics</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="pharmacology">
+                        <div class="book-image">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Rang & Dale's Pharmacology</h3>
+                            <p class="book-author">By Humphrey P. Rang, Maureen M. Dale</p>
+                            <p class="book-description">Internationally renowned textbook on the principles of pharmacology.</p>
+                            <div class="book-tags">
+                                <span class="tag">Pharmacology</span>
+                                <span class="tag">Fundamentals</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="clinical">
+                        <div class="book-image">
+                            <i class="fas fa-pills"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Handbook of Clinical Pharmacy</h3>
+                            <p class="book-author">By Various Authors</p>
+                            <p class="book-description">Practical handbook for clinical pharmacy practice and patient counseling.</p>
+                            <div class="book-tags">
+                                <span class="tag">Clinical</span>
+                                <span class="tag">Handbook</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="research">
+                        <div class="book-image">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Pharmaceutical Research Methods</h3>
+                            <p class="book-author">By Various Research Authors</p>
+                            <p class="book-description">Essential methods and techniques for pharmaceutical research and development.</p>
+                            <div class="book-tags">
+                                <span class="tag">Research</span>
+                                <span class="tag">Methods</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="book-card" data-category="pharmacology">
+                        <div class="book-image">
+                            <i class="fas fa-dna"></i>
+                        </div>
+                        <div class="book-content">
+                            <h3 class="book-title">Molecular Pharmacology</h3>
+                            <p class="book-author">By Terry Kenakin</p>
+                            <p class="book-description">Advanced text on molecular mechanisms of drug action and receptor theory.</p>
+                            <div class="book-tags">
+                                <span class="tag">Pharmacology</span>
+                                <span class="tag">Molecular</span>
+                            </div>
+                            <div class="book-actions">
+                                <a href="#" class="btn-small btn-primary">View Details</a>
+                                <a href="#" class="btn-small btn-outline">Add to List</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Websites Section -->
+        <section id="websites" class="websites-section">
+            <div class="container">
+                <h2 class="section-title">Trusted Pharmaceutical Websites</h2>
+                <p class="section-subtitle">Curated collection of reliable online resources for pharmacists</p>
+                
+                <div class="websites-grid" id="websitesGrid">
+                    <!-- Professional Organizations -->
+                    <div class="website-card" data-category="clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">American Pharmacists Association (APhA)</h3>
+                                <p class="website-url">pharmacist.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">The national professional society of pharmacists in the United States, providing resources, education, and advocacy.</p>
+                        <div class="website-tags">
+                            <span class="tag">Professional</span>
+                            <span class="tag">Education</span>
+                        </div>
+                        <a href="https://www.pharmacist.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="research clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">PubMed</h3>
+                                <p class="website-url">pubmed.ncbi.nlm.nih.gov</p>
+                            </div>
+                        </div>
+                        <p class="website-description">Free search engine for biomedical and life sciences literature, essential for evidence-based practice.</p>
+                        <div class="website-tags">
+                            <span class="tag">Research</span>
+                            <span class="tag">Literature</span>
+                        </div>
+                        <a href="https://pubmed.ncbi.nlm.nih.gov" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-pills"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">Drugs.com</h3>
+                                <p class="website-url">drugs.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">Comprehensive drug information database with interactions, side effects, and dosing guidelines.</p>
+                        <div class="website-tags">
+                            <span class="tag">Drug Information</span>
+                            <span class="tag">Clinical</span>
+                        </div>
+                        <a href="https://www.drugs.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-heartbeat"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">FDA</h3>
+                                <p class="website-url">fda.gov</p>
+                            </div>
+                        </div>
+                        <p class="website-description">U.S. Food and Drug Administration official website with drug approvals, safety alerts, and regulations.</p>
+                        <div class="website-tags">
+                            <span class="tag">Regulatory</span>
+                            <span class="tag">Safety</span>
+                        </div>
+                        <a href="https://www.fda.gov" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="pharmacology">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-atom"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">DrugBank</h3>
+                                <p class="website-url">drugbank.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">Comprehensive drug database with detailed pharmacological and pharmaceutical information.</p>
+                        <div class="website-tags">
+                            <span class="tag">Pharmacology</span>
+                            <span class="tag">Database</span>
+                        </div>
+                        <a href="https://go.drugbank.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-user-md"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">Medscape</h3>
+                                <p class="website-url">medscape.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">Medical news, CME, and drug reference for healthcare professionals.</p>
+                        <div class="website-tags">
+                            <span class="tag">Education</span>
+                            <span class="tag">News</span>
+                        </div>
+                        <a href="https://www.medscape.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="research">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">Cochrane Library</h3>
+                                <p class="website-url">cochranelibrary.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">High-quality systematic reviews and evidence-based healthcare information.</p>
+                        <div class="website-tags">
+                            <span class="tag">Evidence-Based</span>
+                            <span class="tag">Research</span>
+                        </div>
+                        <a href="https://www.cochranelibrary.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+
+                    <div class="website-card" data-category="clinical">
+                        <div class="website-header">
+                            <div class="website-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <div class="website-info">
+                                <h3 class="website-title">Lexicomp</h3>
+                                <p class="website-url">lexicomp.com</p>
+                            </div>
+                        </div>
+                        <p class="website-description">Clinical drug information and decision support tools for healthcare professionals.</p>
+                        <div class="website-tags">
+                            <span class="tag">Clinical Decision</span>
+                            <span class="tag">Drug Information</span>
+                        </div>
+                        <a href="https://online.lexi.com" target="_blank" class="btn-small btn-primary">Visit Website</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Have suggestions for books or websites? We'd love to hear from you!</p>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@pharmresourcehub.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Support Hours</h4>
+                                <p>Monday - Friday, 9AM - 5PM EST</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-brand">
+                        <i class="fas fa-pills"></i>
+                        <span>PharmResource Hub</span>
+                    </div>
+                    <p>Your trusted source for pharmaceutical education and resources.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#books">Books</a></li>
+                        <li><a href="#websites">Websites</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#" data-filter="clinical">Clinical Pharmacy</a></li>
+                        <li><a href="#" data-filter="pharmacology">Pharmacology</a></li>
+                        <li><a href="#" data-filter="research">Research</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 PharmResource Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
